@@ -1,0 +1,55 @@
+name: cotijubapp
+description: COTIJUBAPP - Saude & Comunidade para a Ilha de Cotijuba.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.2
+  font_awesome_flutter: ^11.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/logo.png
+    - assets/images/sus.png
+    - assets/images/coticast.png
+    - assets/images/erva_cidreira.jpg
+    - assets/images/mastruz.jpeg
+    - assets/images/tucupi.jpeg
+    - assets/images/pata_de_vaca.jpg
+    - assets/images/goiabeira.jpg
+    - assets/images/acafrao.jpg
+    - assets/images/alho.jpg
+    - assets/images/andiroba.jpg
+    - assets/images/boldo.jpg
+    - assets/images/copaiba.jpg
+    - assets/images/gengibre.jpg
+    - assets/images/aroeira.jpg
+    - assets/images/educandario.jpg
+    - assets/images/vai_quem_quer.jpg
+    - assets/images/memorias.jpg
+    - assets/images/banho_ervas.jpg
+    - assets/images/suco_verde.jpg
+    
+
+# Icone do app no celular. Para trocar: substitua as imagens e rode
+#   dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/icone_app.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/icone_app_frente.png"
+  min_sdk_android: 21
